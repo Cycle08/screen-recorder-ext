@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_default_title__",
+  "description": "__MSG_description__",
+  "version": "1.0.7",
+  "default_locale": "en",
+  "icons": {
+    "16": "assets/logo/logo_x16.png",
+    "48": "assets/logo/logo_x48.png",
+    "128": "assets/logo/logo_x128.png"
+  },
+  "action": {
+    "default_icon": "assets/logo/logo_x48.png",
+    "default_popup": "popup/popup.html"
+  },
+  "background": {
+    "service_worker": "sw.js"
+  },
+  "options_page": "options/options.html",
+  "permissions": [
+    "downloads",
+    "tabs",
+    "activeTab",
+    "storage",
+    "tabCapture",
+    "offscreen",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "all_frames": false,
+      "css": [],
+      "js": [
+        "content/content.bundle.js",
+        "shortScreenContent/shortScreenContent.bundle.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "audiosources/audiosources.html",
+        "audiosources/audiosources.bundle.js",
+        "assets/*"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}

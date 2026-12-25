@@ -1,0 +1,17 @@
+{
+  "name": "screen-recorder-ext",
+  "version": "1.0.7",
+  "private": true,
+  "description": "Manifest V3 clean port of Screen Recorder & Screenshot Master (录屏截图大师) for Chrome and Edge.",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "patch": "node tools/patch-src.mjs",
+    "test:chrome": "node tools/test-ext.mjs \"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"",
+    "test:edge": "node tools/test-ext.mjs \"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\""
+  },
+  "devDependencies": {
+    "js-beautify": "^1.15.4",
+    "playwright-core": "^1.59.1"
+  }
+}

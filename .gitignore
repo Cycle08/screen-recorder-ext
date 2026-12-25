@@ -1,0 +1,9 @@
+node_modules/
+dist/
+original/
+pretty/
+*.pem
+*.crx
+*.zip
+.DS_Store
+Thumbs.db

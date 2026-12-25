@@ -1,0 +1,13 @@
+/******************************************
+ * Websanova.com
+ *
+ * Resources for web entrepreneurs
+ *
+ * @author          Websanova
+ * @copyright       Copyright (c) 2012 Websanova.
+ * @license         This wChar jQuery plug-in is dual licensed under the MIT and GPL licenses.
+ * @link            http://www.websanova.com
+ * @github			http://github.com/websanova/wColorPicker
+ * @version         Version 1.3.4
+ *
+ ******************************************/

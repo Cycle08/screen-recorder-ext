@@ -1,0 +1,293 @@
+{
+   "access_power": {
+      "message": "If you don't see a pop-up window or accidentally click the block button, you can click the icon in the address bar and select always allow access. See the instructions below."
+   },
+   "access_power1": {
+      "message": "You can refresh this tab to see if access was successfully granted."
+   },
+   "content_edit_content": {
+      "message": "Refresh the page to restore it."
+   },
+   "content_edit_remind": {
+      "message": "Now you can edit the content of the page."
+   },
+   "default_title": {
+      "message": "Screen Recorder & Screenshot Master"
+   },
+   "description": {
+      "message": "Free simple screen recording and screenshot tools can quickly share the screen and capture the whole page"
+   },
+   "editor_clipboard": {
+      "message": "CLIPBOARD"
+   },
+   "editor_copy": {
+      "message": "COPY TO "
+   },
+   "editor_copy_clipboard": {
+      "message": "Success"
+   },
+   "editor_download": {
+      "message": " IMAGE"
+   },
+   "editor_save": {
+      "message": "SAVE AS"
+   },
+   "feedback_desc": {
+      "message": "Have Feedback or Need Some Help"
+   },
+   "feedback_email": {
+      "message": "Your Email"
+   },
+   "feedback_message": {
+      "message": "YourMessage"
+   },
+   "feedback_messagePlace": {
+      "message": "wirte your suggestions and questions"
+   },
+   "feedback_send": {
+      "message": "send"
+   },
+   "feedback_success": {
+      "message": "Thanks for your feedback"
+   },
+   "feedback_support": {
+      "message": "You can also give a favorable comment or provide support suggestions at the"
+   },
+   "feedback_touch": {
+      "message": "Get In Touch"
+   },
+   "feedback_twoImagesWaring": {
+      "message": "You can only upload two pictures at most"
+   },
+   "feedback_uploadImage": {
+      "message": "Upload Image"
+   },
+   "feedback_uploadmustImage": {
+      "message": "The upload must be in image format"
+   },
+   "feedback_valemail": {
+      "message": "Please check that your email format is correct.\nThe feedback information should be at least 5 characters."
+   },
+   "feedback_webstore": {
+      "message": "Web Store"
+   },
+   "options_capture_shortcuts": {
+      "message": "Capture Preferences"
+   },
+   "options_capture_shortcuts_set": {
+      "message": "Capture Shortcuts"
+   },
+   "options_dark_model": {
+      "message": "Turn on dark mode for the extension's popup menu"
+   },
+   "options_download_screenshot": {
+      "message": "Download Screenshot As"
+   },
+   "options_personalization": {
+      "message": "Personalization"
+   },
+   "options_saving_prefer": {
+      "message": "Saving Preferences"
+   },
+   "popup_comment": {
+      "message": "Leave a Comment"
+   },
+   "popup_contact": {
+      "message": "Contact Us"
+   },
+   "popup_recording": {
+      "message": "Record"
+   },
+   "popup_recording_camera": {
+      "message": "Camera"
+   },
+   "popup_recording_cancel": {
+      "message": "Cancel"
+   },
+   "popup_recording_countdown": {
+      "message": "Countdown"
+   },
+   "popup_recording_desktop": {
+      "message": "Desktop"
+   },
+   "popup_recording_disabled": {
+      "message": "Disabled"
+   },
+   "popup_recording_getpower": {
+      "message": "Authorize"
+   },
+   "popup_recording_microphone": {
+      "message": "Mic"
+   },
+   "popup_recording_nodevice": {
+      "message": "Device Not Found"
+   },
+   "popup_recording_pause": {
+      "message": "Pause"
+   },
+   "popup_recording_resume": {
+      "message": "Resume"
+   },
+   "popup_recording_showtoolbar": {
+      "message": "Show Annotation Tools"
+   },
+   "popup_recording_start": {
+      "message": "Start Recording"
+   },
+   "popup_recording_stop": {
+      "message": "Stop"
+   },
+   "popup_recording_systemsound": {
+      "message": "System Sound"
+   },
+   "popup_recording_tab": {
+      "message": "This Tab"
+   },
+   "popup_screenshot": {
+      "message": "Screenshot"
+   },
+   "popup_screenshot_editcontent": {
+      "message": "Edit web page text content"
+   },
+   "popup_screenshot_select": {
+      "message": "Selected Area"
+   },
+   "popup_screenshot_uploadfiles": {
+      "message": "Annotate Local & Clipboard Image"
+   },
+   "popup_screenshot_visible": {
+      "message": "Visible Part"
+   },
+   "popup_screenshot_whole": {
+      "message": "Full Page"
+   },
+   "preview_video_createTime": {
+      "message": "Create Time"
+   },
+   "preview_video_default": {
+      "message": "default"
+   },
+   "preview_video_download": {
+      "message": "Download"
+   },
+   "preview_video_downloading": {
+      "message": "Downloading..."
+   },
+   "preview_video_export": {
+      "message": "Video Export"
+   },
+   "preview_video_info": {
+      "message": "video Information"
+   },
+   "preview_video_length": {
+      "message": "Video Length"
+   },
+   "preview_video_size": {
+      "message": "Video Size"
+   },
+   "record_cancel": {
+      "message": "cancel"
+   },
+   "record_draw": {
+      "message": "Annotation"
+   },
+   "record_draw_arrow": {
+      "message": "Arrow"
+   },
+   "record_draw_ellipse": {
+      "message": "Ellipse"
+   },
+   "record_draw_freedraw": {
+      "message": "Brush"
+   },
+   "record_draw_line": {
+      "message": "Line"
+   },
+   "record_draw_rectangle": {
+      "message": "Rectangle"
+   },
+   "record_draw_text": {
+      "message": "Text"
+   },
+   "record_mouse": {
+      "message": "Mouse Style"
+   },
+   "record_mouse_click": {
+      "message": "Click Action"
+   },
+   "record_mouse_hlight": {
+      "message": "Highlight"
+   },
+   "record_mouse_none": {
+      "message": "Default"
+   },
+   "record_mouse_spotlight": {
+      "message": "Spotlight"
+   },
+   "record_remove": {
+      "message": "Clear All"
+   },
+   "record_save": {
+      "message": "save"
+   },
+   "recordfailed_h1": {
+      "message": "Recording failed to start"
+   },
+   "recordfailed_li1_1": {
+      "message": "Choose"
+   },
+   "recordfailed_li1_2": {
+      "message": "Apple menu > System Preferences"
+   },
+   "recordfailed_li1_3": {
+      "message": ", click "
+   },
+   "recordfailed_li1_4": {
+      "message": "Security & Privacy"
+   },
+   "recordfailed_li1_5": {
+      "message": ", then click"
+   },
+   "recordfailed_li1_6": {
+      "message": "Privacy"
+   },
+   "recordfailed_li2_1": {
+      "message": "Select Screen "
+   },
+   "recordfailed_li2_2": {
+      "message": "Recording"
+   },
+   "recordfailed_li2_3": {
+      "message": "(must), Microphone or Camera"
+   },
+   "recordfailed_li3": {
+      "message": "Select the checkbox next to the browser"
+   },
+   "recordfailed_li4": {
+      "message": "Restart your browser and retry"
+   },
+   "recordfailed_p1": {
+      "message": "Recording failed to start because this browser does not have the OS-level access to your Mac's Screen Recording, or you turned on Mic or Camera in the extension's menu while the browser does not have the access to Microphone or Camera."
+   },
+   "recordfailed_p2": {
+      "message": "Please follow steps below to enable access so that you can continue recording."
+   },
+   "upload_desc": {
+      "message": "JPG or PNG"
+   },
+   "upload_desc1": {
+      "message": "You can upload an image with one of the following methods"
+   },
+   "upload_desc11": {
+      "message": "Drag and drop an image file into this field "
+   },
+   "upload_desc12": {
+      "message": "Click to select an image from local disk"
+   },
+   "upload_desc13": {
+      "message": "Paste an image from your clipboard"
+   },
+   "upload_title": {
+      "message": "Upload Your Image"
+   }
+}

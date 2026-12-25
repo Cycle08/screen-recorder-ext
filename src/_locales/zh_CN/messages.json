@@ -1,0 +1,293 @@
+{
+   "access_power": {
+      "message": "如果没有看到弹出窗口或意外单击“阻止”按钮，可以单击地址栏中的图标，然后选择“始终允许授予访问权限”。请参阅下面的说明。"
+   },
+   "access_power1": {
+      "message": "您可以刷新此选项卡以查看是否成功授予访问权限。"
+   },
+   "content_edit_content": {
+      "message": "刷新页面可恢复"
+   },
+   "content_edit_remind": {
+      "message": "现在你可以编辑页面文本内容了"
+   },
+   "default_title": {
+      "message": "录屏截图大师"
+   },
+   "description": {
+      "message": "免费的简单的录屏和截图工具，可以快速分享屏幕，截取整张页面"
+   },
+   "editor_clipboard": {
+      "message": "剪切板"
+   },
+   "editor_copy": {
+      "message": "复制到"
+   },
+   "editor_copy_clipboard": {
+      "message": "复制成功"
+   },
+   "editor_download": {
+      "message": "图片"
+   },
+   "editor_save": {
+      "message": "保存为"
+   },
+   "feedback_desc": {
+      "message": "反馈建议或者需要帮助请联系我们"
+   },
+   "feedback_email": {
+      "message": "邮箱"
+   },
+   "feedback_message": {
+      "message": "问题或建议"
+   },
+   "feedback_messagePlace": {
+      "message": "请写下您的问题或建议"
+   },
+   "feedback_send": {
+      "message": "提交"
+   },
+   "feedback_success": {
+      "message": "感谢您的反馈"
+   },
+   "feedback_support": {
+      "message": "你也可以在网上商店给一个好评或者提供支持建议"
+   },
+   "feedback_touch": {
+      "message": "联系我们"
+   },
+   "feedback_twoImagesWaring": {
+      "message": "最多只能上传两张图片"
+   },
+   "feedback_uploadImage": {
+      "message": "上传图片"
+   },
+   "feedback_uploadmustImage": {
+      "message": "上传的必须是图片格式"
+   },
+   "feedback_valemail": {
+      "message": "请检查您的邮箱格式是否正确,\n反馈信息至少5个字符。"
+   },
+   "feedback_webstore": {
+      "message": "前往"
+   },
+   "options_capture_shortcuts": {
+      "message": "截图设置"
+   },
+   "options_capture_shortcuts_set": {
+      "message": "快捷键设置"
+   },
+   "options_dark_model": {
+      "message": "暗黑模式"
+   },
+   "options_download_screenshot": {
+      "message": "图片默认保存格式为"
+   },
+   "options_personalization": {
+      "message": "个性设置"
+   },
+   "options_saving_prefer": {
+      "message": "图片保存"
+   },
+   "popup_comment": {
+      "message": "给个评价"
+   },
+   "popup_contact": {
+      "message": "联系我们"
+   },
+   "popup_recording": {
+      "message": "录屏"
+   },
+   "popup_recording_camera": {
+      "message": "摄像头"
+   },
+   "popup_recording_cancel": {
+      "message": "取消"
+   },
+   "popup_recording_countdown": {
+      "message": "倒计时"
+   },
+   "popup_recording_desktop": {
+      "message": "桌面"
+   },
+   "popup_recording_disabled": {
+      "message": "不启用"
+   },
+   "popup_recording_getpower": {
+      "message": "获取权限"
+   },
+   "popup_recording_microphone": {
+      "message": "麦克风"
+   },
+   "popup_recording_nodevice": {
+      "message": "没有找到可用设备"
+   },
+   "popup_recording_pause": {
+      "message": "暂停"
+   },
+   "popup_recording_resume": {
+      "message": "继续"
+   },
+   "popup_recording_showtoolbar": {
+      "message": "显示工具栏"
+   },
+   "popup_recording_start": {
+      "message": "开始录制"
+   },
+   "popup_recording_stop": {
+      "message": "停止"
+   },
+   "popup_recording_systemsound": {
+      "message": "系统声音"
+   },
+   "popup_recording_tab": {
+      "message": "标签页"
+   },
+   "popup_screenshot": {
+      "message": "截图"
+   },
+   "popup_screenshot_editcontent": {
+      "message": "编辑网页文本内容"
+   },
+   "popup_screenshot_select": {
+      "message": "选择区域"
+   },
+   "popup_screenshot_uploadfiles": {
+      "message": "编辑本地或剪贴板图片"
+   },
+   "popup_screenshot_visible": {
+      "message": "可视区域"
+   },
+   "popup_screenshot_whole": {
+      "message": "整个页面"
+   },
+   "preview_video_createTime": {
+      "message": "创建时间"
+   },
+   "preview_video_default": {
+      "message": "默认"
+   },
+   "preview_video_download": {
+      "message": "下载"
+   },
+   "preview_video_downloading": {
+      "message": "正在下载..."
+   },
+   "preview_video_export": {
+      "message": "视频导出"
+   },
+   "preview_video_info": {
+      "message": "视频信息"
+   },
+   "preview_video_length": {
+      "message": "视频长度"
+   },
+   "preview_video_size": {
+      "message": "视频大小"
+   },
+   "record_cancel": {
+      "message": "取消"
+   },
+   "record_draw": {
+      "message": "标注工具"
+   },
+   "record_draw_arrow": {
+      "message": "箭头"
+   },
+   "record_draw_ellipse": {
+      "message": "椭圆框"
+   },
+   "record_draw_freedraw": {
+      "message": "画笔"
+   },
+   "record_draw_line": {
+      "message": "直线"
+   },
+   "record_draw_rectangle": {
+      "message": "矩形框"
+   },
+   "record_draw_text": {
+      "message": "文本"
+   },
+   "record_mouse": {
+      "message": "鼠标指针样式"
+   },
+   "record_mouse_click": {
+      "message": "点击动效"
+   },
+   "record_mouse_hlight": {
+      "message": "高亮指针"
+   },
+   "record_mouse_none": {
+      "message": "默认"
+   },
+   "record_mouse_spotlight": {
+      "message": "聚光灯"
+   },
+   "record_remove": {
+      "message": "移除标注"
+   },
+   "record_save": {
+      "message": "保存"
+   },
+   "recordfailed_h1": {
+      "message": "录制失败解决方案"
+   },
+   "recordfailed_li1_1": {
+      "message": "选取"
+   },
+   "recordfailed_li1_2": {
+      "message": "Mac菜单 > “系统偏好设置”"
+   },
+   "recordfailed_li1_3": {
+      "message": ", 选择 "
+   },
+   "recordfailed_li1_4": {
+      "message": "“安全性与隐私”"
+   },
+   "recordfailed_li1_5": {
+      "message": ", 然后选择"
+   },
+   "recordfailed_li1_6": {
+      "message": "“隐私”"
+   },
+   "recordfailed_li2_1": {
+      "message": "选择"
+   },
+   "recordfailed_li2_2": {
+      "message": "屏幕录制"
+   },
+   "recordfailed_li2_3": {
+      "message": "(必须), 摄像头与麦克风"
+   },
+   "recordfailed_li3": {
+      "message": "选中浏览器旁边的复选框"
+   },
+   "recordfailed_li4": {
+      "message": "重新启动浏览器并重试"
+   },
+   "recordfailed_p1": {
+      "message": "录制无法开始，因为浏览器没有对 Mac 屏幕录制操作的访问权限，或者您在扩展程序菜单中打开了麦克风或摄像头，而浏览器无权访问麦克风或摄像头。"
+   },
+   "recordfailed_p2": {
+      "message": "请按照以下步骤启用访问，以便您可以继续录制。"
+   },
+   "upload_desc": {
+      "message": "JPG或PNG"
+   },
+   "upload_desc1": {
+      "message": "可以使用一下方法之一上传图片"
+   },
+   "upload_desc11": {
+      "message": "将图像文件拖放到此处 "
+   },
+   "upload_desc12": {
+      "message": "单击可从本地选择图片文件"
+   },
+   "upload_desc13": {
+      "message": "从剪贴板粘贴图片"
+   },
+   "upload_title": {
+      "message": "上传你的图片"
+   }
+}

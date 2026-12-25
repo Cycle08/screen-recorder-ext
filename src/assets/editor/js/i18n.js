@@ -1,0 +1,1 @@
+window.onload=function(){$(".pdf").find("span").text(chrome.i18n.getMessage("editor_save")),$(".save").find("b").text(chrome.i18n.getMessage("editor_download")),$(".save").find("span").text(chrome.i18n.getMessage("editor_save")),$(".copy").find("span").text(chrome.i18n.getMessage("editor_copy")),$(".copy").find("b").text(chrome.i18n.getMessage("editor_clipboard"))};

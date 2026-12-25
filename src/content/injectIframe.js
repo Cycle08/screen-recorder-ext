@@ -1,0 +1,1 @@
+var recordScreenExtensionFrame=document.createElement("iframe");recordScreenExtensionFrame.style.display="none",recordScreenExtensionFrame.src=chrome.runtime.getURL("audiosources/audiosources.html"),recordScreenExtensionFrame.allow="microphone; camera",document.body.appendChild(recordScreenExtensionFrame);
