@@ -1,6 +1,6 @@
 # 录屏截图大师 (MV3 Clean Edition)
 
-基于「录屏截图大师」v1.0.7 移植的 **Manifest V3** 净化版浏览器扩展，兼容现代 **Google Chrome**、**Microsoft Edge** 及其他 Chromium 内核浏览器。
+基于「录屏截图大师」移植的 **Manifest V3** 净化版浏览器扩展，兼容现代 **Google Chrome**、**Microsoft Edge** 及其他 Chromium 内核浏览器。
 
 ## 主要改动
 

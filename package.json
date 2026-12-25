@@ -1,6 +1,6 @@
 {
   "name": "screen-recorder-ext",
-  "version": "1.0.7",
+  "version": "1.0.0",
   "private": true,
   "description": "Manifest V3 clean port of Screen Recorder & Screenshot Master (录屏截图大师) for Chrome and Edge.",
   "type": "module",

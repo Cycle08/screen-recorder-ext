@@ -44,7 +44,7 @@
   window.__mv3Popups = new Set();
 
   // Manifest shim (offscreen documents don't expose chrome.runtime.getManifest)
-  const manifestCache = { version: '1.0.7', manifest_version: 3 };
+  const manifestCache = { version: '1.0.0', manifest_version: 3 };
   chrome.runtime.getManifest = function () {
     return manifestCache;
   };
