@@ -79,7 +79,6 @@ for (const rel of [
 const bundlePages = [
   'audiosources/audiosources.html',
   'camera/camera.html',
-  'feedback/feedback.html',
   'getaccess/getaccess.html',
   'options/options.html',
   'popup/popup.html',
@@ -129,6 +128,44 @@ const oldBgHtml = path.join(srcDir, 'background/background.html');
 if (fs.existsSync(oldBgHtml)) {
   fs.unlinkSync(oldBgHtml);
   console.log('removed obsolete src/background/background.html');
+}
+
+// 7. Remove 'Rate us' (popup_comment) and 'Contact us' (popup_contact) from popup.bundle.js
+{
+  let pop = fs.readFileSync(path.join(origDir, 'popup/popup.bundle.js'), 'utf8');
+  const methodsTarget = 'openEmail:function(){window.open(chrome.extension.getURL("feedback/feedback.html"))},openComment:function(){window.open("https://chrome.google.com/webstore/detail/screen-recorder-screensho/igkkmokkmlbkkgdnkkancbonkbbmkioc")},';
+  assert(pop.includes(methodsTarget), 'Could not find openEmail/openComment methods in popup.bundle.js');
+  pop = pop.replace(methodsTarget, '');
+
+  const renderTarget = 'Pl("div",{class:"evaluate",onClick:t[2]||(t[2]=function(){return o.openComment&&o.openComment.apply(o,arguments)})},[lr,Pl("span",null,d(e.$i18n("popup_comment")),1)]),Pl("div",{class:"contact-us",onClick:t[3]||(t[3]=function(){return o.openEmail&&o.openEmail.apply(o,arguments)})},[ar,Pl("span",null,d(e.$i18n("popup_contact")),1)]),';
+  assert(pop.includes(renderTarget), 'Could not find evaluate/contact-us render nodes in popup.bundle.js');
+  pop = pop.replace(renderTarget, '');
+
+  for (const forbidden of ['popup_comment', 'popup_contact', 'openComment', 'openEmail', 'feedback/feedback.html', 'chrome.google.com/webstore']) {
+    assert(!pop.includes(forbidden), 'Forbidden string still in popup.bundle.js: ' + forbidden);
+  }
+  fs.writeFileSync(path.join(srcDir, 'popup/popup.bundle.js'), pop, 'utf8');
+  console.log('patched popup/popup.bundle.js (removed rate-us & contact-us)');
+}
+
+// 8. Remove obsolete feedback/ directory from src/
+const feedbackDir = path.join(srcDir, 'feedback');
+if (fs.existsSync(feedbackDir)) {
+  fs.rmSync(feedbackDir, { recursive: true, force: true });
+  console.log('removed src/feedback/');
+}
+
+// 9. Clean unused popup_comment, popup_contact, and feedback_* keys from _locales/*/messages.json
+for (const loc of ['en', 'zh', 'zh_CN']) {
+  const locPath = path.join(srcDir, '_locales', loc, 'messages.json');
+  const data = JSON.parse(fs.readFileSync(path.join(origDir, '_locales', loc, 'messages.json'), 'utf8'));
+  for (const k of Object.keys(data)) {
+    if (k === 'popup_comment' || k === 'popup_contact' || k.startsWith('feedback_')) {
+      delete data[k];
+    }
+  }
+  fs.writeFileSync(locPath, JSON.stringify(data, null, 3) + '\n', 'utf8');
+  console.log('cleaned _locales/' + loc + '/messages.json');
 }
 
 console.log('ALL PATCHES SUCCEEDED');

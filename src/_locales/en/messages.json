@@ -32,45 +32,6 @@
    "editor_save": {
       "message": "SAVE AS"
    },
-   "feedback_desc": {
-      "message": "Have Feedback or Need Some Help"
-   },
-   "feedback_email": {
-      "message": "Your Email"
-   },
-   "feedback_message": {
-      "message": "YourMessage"
-   },
-   "feedback_messagePlace": {
-      "message": "wirte your suggestions and questions"
-   },
-   "feedback_send": {
-      "message": "send"
-   },
-   "feedback_success": {
-      "message": "Thanks for your feedback"
-   },
-   "feedback_support": {
-      "message": "You can also give a favorable comment or provide support suggestions at the"
-   },
-   "feedback_touch": {
-      "message": "Get In Touch"
-   },
-   "feedback_twoImagesWaring": {
-      "message": "You can only upload two pictures at most"
-   },
-   "feedback_uploadImage": {
-      "message": "Upload Image"
-   },
-   "feedback_uploadmustImage": {
-      "message": "The upload must be in image format"
-   },
-   "feedback_valemail": {
-      "message": "Please check that your email format is correct.\nThe feedback information should be at least 5 characters."
-   },
-   "feedback_webstore": {
-      "message": "Web Store"
-   },
    "options_capture_shortcuts": {
       "message": "Capture Preferences"
    },
@@ -88,12 +49,6 @@
    },
    "options_saving_prefer": {
       "message": "Saving Preferences"
-   },
-   "popup_comment": {
-      "message": "Leave a Comment"
-   },
-   "popup_contact": {
-      "message": "Contact Us"
    },
    "popup_recording": {
       "message": "Record"

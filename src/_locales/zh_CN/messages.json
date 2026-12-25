@@ -32,45 +32,6 @@
    "editor_save": {
       "message": "保存为"
    },
-   "feedback_desc": {
-      "message": "反馈建议或者需要帮助请联系我们"
-   },
-   "feedback_email": {
-      "message": "邮箱"
-   },
-   "feedback_message": {
-      "message": "问题或建议"
-   },
-   "feedback_messagePlace": {
-      "message": "请写下您的问题或建议"
-   },
-   "feedback_send": {
-      "message": "提交"
-   },
-   "feedback_success": {
-      "message": "感谢您的反馈"
-   },
-   "feedback_support": {
-      "message": "你也可以在网上商店给一个好评或者提供支持建议"
-   },
-   "feedback_touch": {
-      "message": "联系我们"
-   },
-   "feedback_twoImagesWaring": {
-      "message": "最多只能上传两张图片"
-   },
-   "feedback_uploadImage": {
-      "message": "上传图片"
-   },
-   "feedback_uploadmustImage": {
-      "message": "上传的必须是图片格式"
-   },
-   "feedback_valemail": {
-      "message": "请检查您的邮箱格式是否正确,\n反馈信息至少5个字符。"
-   },
-   "feedback_webstore": {
-      "message": "前往"
-   },
    "options_capture_shortcuts": {
       "message": "截图设置"
    },
@@ -88,12 +49,6 @@
    },
    "options_saving_prefer": {
       "message": "图片保存"
-   },
-   "popup_comment": {
-      "message": "给个评价"
-   },
-   "popup_contact": {
-      "message": "联系我们"
    },
    "popup_recording": {
       "message": "录屏"

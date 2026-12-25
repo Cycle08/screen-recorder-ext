@@ -96,15 +96,20 @@ try {
       hasRefreshFn: typeof window.refreshOperateBtns === 'function',
       hasGetAllDevicesFn: typeof window.getAllDevices === 'function',
       textLen: document.body.innerText.trim().length,
+      hasEvaluate: !!document.querySelector('.evaluate'),
+      hasContact: !!document.querySelector('.contact-us'),
     };
   });
   console.log(`[${browserName}] Popup:`, JSON.stringify(popupState));
   if (!popupState.hasBg || !popupState.mv3Ready || popupState.textLen < 10) {
     throw new Error('Popup failed to initialize properly');
   }
+  if (popupState.hasEvaluate || popupState.hasContact) {
+    throw new Error('Popup still contains evaluate/contact-us elements');
+  }
 
   // 2. Test options, uploadorcopy, feedback, getaccess pages
-  for (const rel of ['options/options.html', 'uploadorcopy/uploadorcopy.html', 'feedback/feedback.html', 'getaccess/getaccess.html']) {
+  for (const rel of ['options/options.html', 'uploadorcopy/uploadorcopy.html', 'getaccess/getaccess.html']) {
     const p = await ctx.newPage();
     await p.goto(`chrome-extension://${id}/${rel}`, { waitUntil: 'load' });
     await p.waitForSelector('#app > *', { timeout: 8000 });
